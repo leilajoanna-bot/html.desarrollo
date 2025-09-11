@@ -1,0 +1,110 @@
+
+body {
+    height: 100%;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: hsl(44, 91%, 31%)
+    background-image: linear-gradient(to right top, #d16ba5, #c777b9, #ba83ca, #aa8fd8, #9a9ae1, #8aa7ec, #79b3f4, #69bff8, #52cffe, #41dfff, #46eefa, #5ffbf1);
+;
+}
+
+.navbar-blanco {
+    background-color: #ffffff;
+    color: #000000;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #cccccc;
+}
+.navbar-blanco .logo { height: 40px; margin-left: 20px; }
+.navbar-blanco .logo-unpaz { height: 40px; margin-right: 20px; }
+
+
+.navbar-celeste {
+    background-color: hsl(43, 64%, 44%);
+    color: #ffffff;
+    padding: 10px;
+    text-align: center;
+}
+.navbar-celeste .menu {
+    list-style: none;
+    padding: 0; margin: 0;
+    display: flex; justify-content: center;
+}
+.navbar-celeste .menu li {
+    display: inline; margin: 0 70px; cursor: pointer; color: #ffffff;
+}
+
+
+.container {
+    display: flex;
+    background-color: #FEFCD3;
+    padding: 0;
+    gap: 2%;
+    height: calc(100vh - 80px - 40px); 
+    box-sizing: border-box;
+}
+
+
+.sidebar {
+    flex: 0 0 28%;
+     background-color: #E8D4A7
+;
+;
+    padding: 1vw 1vw;
+    text-align: center;
+    border-right: 1px solid #000000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+    height: 100%;
+    min-height: 0;
+}
+
+.main-content {
+    flex: 0 0 24%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2vw;
+}
+.main-content img {
+    width: 100%;
+    max-width: 300px;
+  
+    height: auto;
+    display: block;
+}
+
+.text-content {
+    flex: 0 1 44%;
+    max-width: 640px;
+    min-width: 320px;
+    display: flex;              
+    flex-direction: column;       
+    justify-content: center;     
+    align-items: flex-start;      
+    padding: 1vw;
+    margin-bottom: 0%;
+    text-align: left;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+    height: 100%;                 
+}
+.text-content p {
+    margin: 0 0 12px 0;         
+}
+
+.footer {
+    background-color: hsl(44, 80%, 42%);
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    left: 0;
+}
